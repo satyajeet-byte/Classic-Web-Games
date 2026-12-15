@@ -2,10 +2,12 @@
 
 A collection of four classic browser-based games built with HTML5, CSS3 and vanilla JavaScript. Each game is a standalone HTML file with embedded styling and game logic.
 
-## Play online
+## Play Online
 
-[Open the arcade](https://satyajeet-byte.github.io/Classic-Web-Games/) (available after GitHub Pages is enabled).
+[**Launch Classic Web Games**](https://satyajeet-byte.github.io/Classic-Web-Games/)
 
+Play all games directly in your browser.
+No installation or downloads required.
 ## Games and controls
 
 | Game | Features | Controls |
